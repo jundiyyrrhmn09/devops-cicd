@@ -5,7 +5,7 @@ on:
     branches: [ "main" ]
 
 env:
-  IMAGE_NAME: <username_dockerhub>/test-cicd
+  IMAGE_NAME: jundiyyrrhmn09/test-cicd
   REGISTRY: docker.io
 
 jobs:
